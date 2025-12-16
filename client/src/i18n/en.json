@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "home": "Home",
+    "builder": "Builder",
+    "templates": "Templates",
+    "logo": "CV Builder"
+  },
+  "home": {
+    "hero": {
+      "title": "Build Your Professional Resume",
+      "subtitle": "Create stunning CVs in minutes with our modern templates. Stand out from the crowd and land your dream job.",
+      "cta": "Start Building",
+      "secondary": "View Templates"
+    },
+    "features": {
+      "title": "Why Choose CV Builder?",
+      "templates": {
+        "title": "Professional Templates",
+        "description": "Choose from beautifully designed templates that make your experience shine."
+      },
+      "bilingual": {
+        "title": "Bilingual Support",
+        "description": "Create resumes in English or Arabic with automatic RTL/LTR switching."
+      },
+      "pdf": {
+        "title": "Export to PDF",
+        "description": "Download your CV as a high-quality PDF ready for applications."
+      },
+      "preview": {
+        "title": "Live Preview",
+        "description": "See your changes in real-time as you build your perfect resume."
+      }
+    },
+    "templateShowcase": {
+      "title": "Choose Your Style",
+      "subtitle": "Professional templates designed for every industry"
+    }
+  },
+  "builder": {
+    "title": "Build Your CV",
+    "sections": {
+      "personal": "Personal Information",
+      "summary": "Professional Summary",
+      "experience": "Work Experience",
+      "education": "Education",
+      "skills": "Skills"
+    },
+    "fields": {
+      "fullName": "Full Name",
+      "jobTitle": "Job Title",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "location": "Location",
+      "website": "Website",
+      "linkedin": "LinkedIn Profile",
+      "summary": "Write a brief professional summary...",
+      "company": "Company Name",
+      "position": "Position",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "current": "Currently working here",
+      "description": "Description",
+      "institution": "Institution",
+      "degree": "Degree",
+      "field": "Field of Study",
+      "skill": "Skill",
+      "level": "Level"
+    },
+    "actions": {
+      "add": "Add",
+      "remove": "Remove",
+      "download": "Download PDF",
+      "preview": "Preview",
+      "edit": "Edit",
+      "save": "Save"
+    },
+    "placeholders": {
+      "fullName": "John Doe",
+      "jobTitle": "Senior Software Engineer",
+      "email": "john@example.com",
+      "phone": "+1 (555) 123-4567",
+      "location": "New York, NY",
+      "website": "www.johndoe.com",
+      "linkedin": "linkedin.com/in/johndoe",
+      "company": "Tech Company Inc.",
+      "position": "Software Engineer",
+      "institution": "University Name",
+      "degree": "Bachelor's Degree",
+      "field": "Computer Science",
+      "skill": "JavaScript"
+    },
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "expert": "Expert"
+    }
+  },
+  "templates": {
+    "title": "Choose Your Template",
+    "subtitle": "Select from our professional designs",
+    "modern": {
+      "name": "Modern Executive",
+      "description": "Bold sidebar design with clean typography. Perfect for executives and managers."
+    },
+    "minimal": {
+      "name": "Minimal Professional",
+      "description": "Clean, typography-focused layout with generous whitespace. Ideal for creative professionals."
+    },
+    "creative": {
+      "name": "Creative Grid",
+      "description": "Dynamic asymmetric layout with skill badges. Great for designers and developers."
+    },
+    "useTemplate": "Use Template",
+    "selected": "Selected"
+  },
+  "footer": {
+    "copyright": "© 2024 CV Builder. All rights reserved.",
+    "tagline": "Build your future, one resume at a time."
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "common": {
+    "present": "Present",
+    "to": "to"
+  }
+}

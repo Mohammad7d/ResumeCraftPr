@@ -1,0 +1,207 @@
+
+
+---
+
+✨ Prompt جاهز:
+
+I want you to generate a full professional React project folder structure and source code for a modern CV Builder website that supports both Arabic and English. Follow these instructions exactly:
+
+
+---
+
+🔹 Project Objective:
+
+Create a Modern CV Builder Website where the user can:
+
+Enter CV data (name, job, summary, skills, education, experience)
+
+Choose from multiple modern templates
+
+See a live preview
+
+Download the CV as a high-quality PDF
+
+Switch between Arabic and English
+
+Enjoy a clean, modern UI
+
+
+
+---
+
+🔹 Required Technologies:
+
+React.js (functional components + hooks)
+
+React Router
+
+Context API (for storing CV data globally)
+
+i18next (for Arabic/English translation)
+
+html2pdf.js (export to PDF)
+
+Clean component structure
+
+Modern responsive design
+
+
+
+---
+
+🔹 Folder Structure (IMPORTANT → follow exactly):
+
+cv-builder/
+  public/
+    assets/
+      images/
+  src/
+    i18n/
+      i18n.js
+      ar.json
+      en.json
+    components/
+      Navbar/
+        Navbar.jsx
+        Navbar.css
+      Footer/
+        Footer.jsx
+        Footer.css
+      LanguageSwitcher.jsx
+      InputField.jsx
+      SectionTitle.jsx
+    pages/
+      Home/
+        Home.jsx
+        Home.css
+      Builder/
+        Builder.jsx
+        Builder.css
+      Templates/
+        Templates.jsx
+        Templates.css
+      Preview/
+        Preview.jsx
+        Preview.css
+      NotFound.jsx
+    templates/
+      Modern/
+        ModernTemplate.jsx
+        ModernTemplate.css
+      Minimal/
+        MinimalTemplate.jsx
+        MinimalTemplate.css
+      Simple/
+        SimpleTemplate.jsx
+        SimpleTemplate.css
+    context/
+      CVContext.js
+    hooks/
+      useLocalStorage.js
+    utils/
+      pdfGenerator.js
+      validators.js
+    styles/
+      global.css
+      variables.css
+    router/
+      AppRouter.jsx
+    App.js
+    index.js
+
+
+---
+
+🔹 Requirements for Each Part:
+
+1) Translation system
+
+Arabic (ar.json)
+
+English (en.json)
+
+auto RTL/LTR switching
+
+
+2) Navbar
+
+Logo
+
+Links (Home – Builder – Templates)
+
+LanguageSwitcher component
+
+
+3) Home Page
+
+Hero section
+
+“Start Now” button
+
+Display template previews
+
+
+4) Builder Page
+
+Left side:
+
+Input fields: personal info, skills, experience, education
+Right side:
+
+Live preview using selected template
+
+Button “Download PDF”
+
+
+5) Templates Page
+
+3 modern templates
+
+Preview each
+
+Button “Use Template”
+
+
+6) PDF Export
+
+Must use html2pdf.js and generate high-quality PDF.
+
+7) Modern Design
+
+Use:
+
+CSS Grid / Flexbox
+
+Clean spacing
+
+Smooth transitions
+
+Light mode only
+
+
+
+---
+
+🔹 What I want from you:
+
+Generate for me:
+
+✔ All React source code
+✔ All components fully working
+✔ All translation files
+✔ All template code
+✔ All CSS styles
+✔ Routing
+✔ Context logic
+✔ Working PDF export
+✔ A final ZIP-ready project structure
+
+Make the output complete, clean, and ready to run instantly after npm install.
+
+
+---
+
+End of Prompt
+
+
+---
